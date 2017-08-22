@@ -1,20 +1,22 @@
 # Introduction
-This page will provide details about the current and future enhancements to the graphical editor. This roadmap is a work in progress and may need to be refined as enhancements are made.
+This page will provide details about the current and future enhancements being implemented to the graphical editor. This roadmap is to provide insight into the enhancement being performed and to encourage discussion regarding the implementation of features on the roadmap. The exact scope of many of the features are still under consideration and will be adjusted as improvements are implemented based on projected available resources.
 
-# Major Upcoming Changes
+# Upcoming Significant Changes
+A few of the enhancements being planned will have potentially major impact on existing functionality.
+Unless otherwise stated, the tasks listed here are also listed below as part of their milestone.
 - [Eclipse Properties View Support](../issues/212)
 - [Loosen Up Editing Rules](../issues/193)
 - [Diagram Type Support and Diagram Configuration Improvements](../issues/211)
 - [New User Interface Views](../issues/214)
-- [Migrate to GEF5](../issues/217) - Under consideration. Will move forward if it can be done while meeting milestones.
+- [Migrate to GEF5](../issues/217) - Under consideration. Not part of any milestone. Will move forward if it can be done while meeting milestones.
 
 # Milestones
 ## [M1](../milestone/8)
-These capabilities were implemented and released for OSATE 2.2.3
-- [Support for displaying the bindings between descendant software and execution platform components](../issues/197)
-- [Prevent Creating Mode in Component Implementation when Modes Exist in Component Type](../issues/168)
-- [Improved Shape Placement Capabilities](../issues/152)
-- [Navigate to diagrams containing the classifier type of subcomponents which have a component implementation classifier](../issues/62)
+**These capabilities were implemented and released for OSATE 2.2.3**
+- [x] [Support for displaying the bindings between descendant software and execution platform components](../issues/197)
+- [x] [Prevent Creating Mode in Component Implementation when Modes Exist in Component Type](../issues/168)
+- [x] [Improved Shape Placement Capabilities](../issues/152)
+- [x] [Navigate to diagrams containing the classifier type of subcomponents which have a component implementation classifier](../issues/62)
 
 ## [M2](../milestone/9)
 - [Basic Formatting Support](../issues/151)
