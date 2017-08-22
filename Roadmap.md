@@ -1,6 +1,9 @@
 # Introduction
 This page will provide details about the current and future enhancements to the graphical editor. This roadmap is a work in progress and may need to be refined as enhancements are made.
 
+- [Migrate to GEF5](../issues/217)
+
+# Milestones
 ## [M1](../milestone/8)
 These capabilities were implemented and released for OSATE 2.2.3
 - [Support for displaying the bindings between descendant software and execution platform components](../issues/197)
