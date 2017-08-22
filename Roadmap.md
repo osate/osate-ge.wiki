@@ -9,9 +9,9 @@ These capabilities were implemented and released for OSATE 2.2.3
 - [Navigate to diagrams containing the classifier type of subcomponents which have a component implementation classifier](../issues/62)
 
 ## [M2](../milestone/9)
-- [Capability to Assign Multiple Model Elements to Modes Simultaneously](../issues/200)
-- [Integrate the Eclipse Layout Toolkit (ELK)](../issues/158)
 - [Basic Formatting Support](../issues/151)
+- [Integrate the Eclipse Layout Toolkit (ELK)](../issues/158)
+- [Capability to Assign Multiple Model Elements to Modes Simultaneously](../issues/200)
 - [Capability to Correct Broken References to the AADL Model](../issues/136)
 - [Flow and Mode Highlighting Improvements](../issues/133)
 
