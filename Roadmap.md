@@ -20,7 +20,7 @@ These capabilities were implemented and released for OSATE 2.2.3
 
 ## [M3](../milestone/10)
 - [Eclipse Properties View Support](../issues/212)
-- [Diagram Types and Diagram Configuration Improvements Support](../issues/211)
+- [Diagram Type Support and Diagram Configuration Improvements](../issues/211)
 - [Show Bindings in Instance Model](../issues/196)
 - [Loosen Up Editing Rules](../issues/193)
 
