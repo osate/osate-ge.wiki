@@ -1,7 +1,12 @@
 # Introduction
 This page will provide details about the current and future enhancements to the graphical editor. This roadmap is a work in progress and may need to be refined as enhancements are made.
 
-- [Migrate to GEF5](../issues/217)
+# Major Upcoming Changes
+- [Eclipse Properties View Support](../issues/212)
+- [Loosen Up Editing Rules](../issues/193)
+- [Diagram Type Support and Diagram Configuration Improvements](../issues/211)
+- [New User Interface Views](../issues/214)
+- [Migrate to GEF5](../issues/217) - Under consideration. Will move forward if it can be done while meeting milestones.
 
 # Milestones
 ## [M1](../milestone/8)
