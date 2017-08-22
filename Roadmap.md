@@ -1,9 +1,40 @@
 # Introduction
 This page will provide details about the current and future enhancements to the graphical editor. This roadmap is a work in progress and may need to be refined as enhancements are made.
 
-## M1
+## [M1](../milestone/8)
 - [Support for displaying the bindings between descendant software and execution platform components](../issues/197)
 - [Prevent Creating Mode in Component Implementation when Modes Exist in Component Type](../issues/168)
 - [Improved Shape Placement Capabilities](../issues/152)
 - [Navigate to diagrams containing the classifier type of subcomponents which have a component implementation classifier](../issues/62)
 
+## [M2](../milestone/9)
+- [Capability to Assign Multiple Model Elements to Modes Simultaneously](../issues/200)
+- [Integrate the Eclipse Layout Toolkit (ELK)](../issues/158)
+- [Basic Formatting Support](../issues/151)
+- [Capability to Correct Broken References to the AADL Model](../issues/136)
+- [Flow and Mode Highlighting Improvements](../issues/133)
+
+## [M3](../milestone/10)
+- [Eclipse Properties View Support](../issues/212)
+- [Diagram Types and Diagram Configuration Improvements Support](../issues/211)
+- [Show Bindings in Instance Model](../issues/196)
+- [Loosen Up Editing Rules](../issues/193)
+
+## [M4](../milestone/11)
+- [Test Suite and Regression Tests](../issues/215)
+- [New User Interface Views](../issues/214)
+- [Support Diagrams of Multiple Packages and Improve Package Support](../issues/213)
+- [Use Image as Background for Shape](../issues/154)
+
+## [M4](../milestone/12)
+- [Improve Undo and Redo Support](../issues/216)
+- [Alignment Tools](../issues/204)
+- [Create API for Exporting Diagrams](../issues/199)
+- [Copy/paste of model elements](../issues/15)
+
+## [M5](../milestone/13)
+- [Visualize Mode and Flows for Instance Model](../issues/201)
+- [Documentation Improvements](../issues/198)
+- [Support Annotations/Comments on Diagrams](../issues/187)
+- [Extend EMV2 Support](../issues/147)
+- [Improve Property Editing Support ](../issues/140)
