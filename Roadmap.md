@@ -19,11 +19,11 @@ Unless otherwise stated, the tasks listed here are also listed below as part of 
 - [x] [Navigate to diagrams containing the classifier type of subcomponents which have a component implementation classifier](../issues/62)
 
 ## [M2](../milestone/9)
-- [Basic Formatting Support](../issues/151)
-- [Integrate the Eclipse Layout Toolkit (ELK)](../issues/158)
-- [Capability to Assign Multiple Model Elements to Modes Simultaneously](../issues/200)
-- [Capability to Correct Broken References to the AADL Model](../issues/136)
-- [Flow and Mode Highlighting Improvements](../issues/133)
+- [x] [Basic Formatting Support](../issues/151)
+- [ ] [Integrate the Eclipse Layout Toolkit (ELK)](../issues/158)
+- [ ] [Capability to Assign Multiple Model Elements to Modes Simultaneously](../issues/200)
+- [ ] [Capability to Correct Broken References to the AADL Model](../issues/136)
+- [ ] [Flow and Mode Highlighting Improvements](../issues/133)
 
 ## [M3](../milestone/10)
 - [Eclipse Properties View Support](../issues/212)
