@@ -20,10 +20,10 @@ Unless otherwise stated, the tasks listed here are also listed below as part of 
 
 ## [M2](../milestone/9)
 - [x] [Basic Formatting Support](../issues/151)
-- [ ] [Integrate the Eclipse Layout Toolkit (ELK)](../issues/158)
+- [x] [Integrate the Eclipse Layout Toolkit (ELK)](../issues/158)
 - [x] [Capability to Assign Multiple Model Elements to Modes Simultaneously](../issues/200)
-- [ ] [Capability to Correct Broken References to the AADL Model](../issues/136)
-- [ ] [Flow and Mode Highlighting Improvements](../issues/133)
+- [x] [Capability to Correct Broken References to the AADL Model](../issues/136)
+- [x] [Flow and Mode Highlighting Improvements](../issues/133)
 
 ## [M3](../milestone/10)
 - [Eclipse Properties View Support](../issues/212)
