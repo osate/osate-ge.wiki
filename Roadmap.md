@@ -26,10 +26,10 @@ Unless otherwise stated, the tasks listed here are also listed below as part of 
 - [x] [Flow and Mode Highlighting Improvements](../issues/133)
 
 ## [M3](../milestone/10)
-- [ ] [Eclipse Properties View Support](../issues/212)
+- [x] [Eclipse Properties View Support](../issues/212)
 - [ ] [Diagram Type Support and Diagram Configuration Improvements](../issues/211)
-- [ ] [Show Bindings in Instance Model](../issues/196)
-- [ ] [Loosen Up Editing Rules](../issues/193)
+- [x] [Show Bindings in Instance Model](../issues/196)
+- [x] [Loosen Up Editing Rules](../issues/193)
 
 ## [M4](../milestone/11)
 - [ ] [Test Suite and Regression Tests](../issues/215)
