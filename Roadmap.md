@@ -8,7 +8,7 @@ Unless otherwise stated, the tasks listed here are also listed below as part of 
 - [Loosen Up Editing Rules](../issues/193)
 - [Diagram Type Support and Diagram Configuration Improvements](../issues/211)
 - [New User Interface Views](../issues/214)
-- [Migrate to GEF5](../issues/217) - Under consideration. Not part of any milestone. Will move forward if it can be done while meeting milestones.
+- [Migrate to GEF5](../issues/217) - Under consideration. Not part of any milestone, but it is a long term goal.
 
 # Milestones
 ## [M1](../milestone/8)
