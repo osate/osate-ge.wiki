@@ -27,7 +27,7 @@ Unless otherwise stated, the tasks listed here are also listed below as part of 
 
 ## [M3](../milestone/10)
 - [x] [Eclipse Properties View Support](../issues/212)
-- [ ] [Diagram Type Support and Diagram Configuration Improvements](../issues/211)
+- [x] [Diagram Type Support and Diagram Configuration Improvements](../issues/211)
 - [x] [Show Bindings in Instance Model](../issues/196)
 - [x] [Loosen Up Editing Rules](../issues/193)
 
