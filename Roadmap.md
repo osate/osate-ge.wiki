@@ -33,7 +33,7 @@ Unless otherwise stated, the tasks listed here are also listed below as part of 
 
 ## [M4](../milestone/11)
 - [ ] [Test Suite and Regression Tests](../issues/215)
-- [ ] [New User Interface Views](../issues/214)
+- [ ] [Diagrams View](../issues/214)
 - [ ] [Support Diagrams of Multiple Packages and Improve Package Support](../issues/213)
 - [ ] [Use Image as Background for Shape](../issues/154)
 
